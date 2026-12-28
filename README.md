@@ -85,3 +85,38 @@ Refilwe Nkosi
 Diploma in ICT (Application Development)
 
 [GitHub Profile](https://github.com/Mreezo)
+
+
+
+## Migration Evidence
+
+### 1. Source Database Restoration
+
+AdventureWorks2012 was successfully restored to SQL Server.
+
+![Database Restoration](Screenshot/01%20-%20database%20restored%20successfully.png)
+
+### 2. Migration Readiness Assessment
+
+The database was assessed for compatibility with Azure SQL Database.
+
+![Migration Readiness](Screenshot/02%20-%20Migration%20readiness.png)
+
+### 3. Azure SQL Deployment
+
+The target Azure SQL Database was successfully deployed.
+
+![Deployment Complete](Screenshot/03%20-%20deployment%20complete.png)
+
+### 4. Migration Completion
+
+The database migration completed successfully using Azure DMS.
+
+![Migration Complete](Screenshot/04%20-%20migration%20complete.png)
+
+### 5. Data Validation
+
+SQL query results were compared between the source and target databases.
+
+![Data Validation](Screenshot/05%20-%20data%20validation.png)
+
